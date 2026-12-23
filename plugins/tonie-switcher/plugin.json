@@ -1,0 +1,9 @@
+{
+  "pluginName": "Tonie Switcher",
+  "author": "CWTops",
+  "version": "1.0.1",
+  "description": "Choose what a Tonie or custom tag plays, and put it back again. English and German.",
+  "pluginHomepage": "https://github.com/CWTops",
+  "teddyCloudSection": "tonies",
+  "icon": "SwapOutlined"
+}
