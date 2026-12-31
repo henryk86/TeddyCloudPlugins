@@ -1,0 +1,9 @@
+{
+  "pluginName": "Leihverwaltung",
+  "description": "Tonies verleihen, zurücknehmen und Fälligkeiten im Blick behalten.",
+  "author": "BearlyCloud",
+  "version": "1.0.0",
+  "pluginHomepage": "https://github.com/henryk86/TeddyCloudPlugins/tree/master/plugins/Leihverwaltung",
+  "teddyCloudSection": "tonies",
+  "icon": "SwapOutlined"
+}
